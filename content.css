@@ -1,0 +1,49 @@
+#upc-panel {
+  width: 128px;
+  box-sizing: border-box;
+  background: #fff;
+  color: #001e00;
+  border: 1px solid #d5e0d5;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  font: 11px/1.3 -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+}
+/* Sits over the empty space right of the job title (position set by content.js). */
+#upc-panel.upc-docked {
+  position: fixed;
+  z-index: 2147483000;
+}
+/* Fallback when no title is found: small, bottom-left, away from Apply. */
+#upc-panel.upc-floating {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+}
+#upc-panel .upc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #14a800;
+  color: #fff;
+  padding: 3px 8px;
+  font-weight: 600;
+  font-size: 11px;
+}
+#upc-panel .upc-x {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+}
+#upc-panel .upc-body { padding: 4px 8px 5px; }
+#upc-panel .upc-big { font-size: 22px; line-height: 1.1; font-weight: 700; color: #14a800; margin-bottom: 2px; }
+#upc-panel .upc-row { display: flex; justify-content: space-between; gap: 4px; padding: 1px 0; border-top: 1px solid #f0f3f0; white-space: nowrap; }
+#upc-panel .upc-row span { color: #5e6d55; }
+#upc-panel .upc-row b { font-weight: 700; }
+#upc-panel .upc-msg { color: #5e6d55; font-size: 11px; padding: 2px 0; }
+.upc-inline { color: #14a800; font-weight: 700; }

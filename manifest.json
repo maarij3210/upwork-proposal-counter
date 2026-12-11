@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Upwork Real Proposal Count",
+  "version": "1.0.0",
+  "description": "Shows the exact number of proposals (and interview/invite stats) on Upwork job pages.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.upwork.com/*"],
+      "js": ["inject.js"],
+      "world": "MAIN",
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": ["https://www.upwork.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
